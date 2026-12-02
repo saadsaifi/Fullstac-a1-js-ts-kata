@@ -1,0 +1,15 @@
+{
+  "name": "stac-a1-js-ts-kata",
+  "version": "1.0.0",
+  "scripts": {
+    "run:modules": "ts-node src/01-modules/index.ts",
+    "run:async": "ts-node src/02-async-await/index.ts",
+    "run:types": "ts-node src/03-types/index.ts",
+    "run:interfaces": "ts-node src/04-interfaces/index.ts",
+    "run:all": "npm run run:modules && npm run run:async && npm run run:types && npm run run:interfaces"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

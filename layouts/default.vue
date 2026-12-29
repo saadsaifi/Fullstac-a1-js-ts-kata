@@ -5,6 +5,7 @@
       <nav>
         <NuxtLink to="/">Home</NuxtLink>
         <NuxtLink to="/kata">Kata</NuxtLink>
+        <NuxtLink to="/styling">Styling</NuxtLink>
       </nav>
     </header>
     <main><slot /></main>
